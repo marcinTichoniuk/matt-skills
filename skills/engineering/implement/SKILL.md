@@ -8,6 +8,8 @@ Implement the work described by the user in the spec or tickets.
 
 If the user passes a ticket reference, fetch it from the issue tracker and state its title before starting. If the reference is ambiguous, ask.
 
+Before you write production code, call the Skill tool with "lazy-first".
+
 Call the Skill tool with "tdd" where possible.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
